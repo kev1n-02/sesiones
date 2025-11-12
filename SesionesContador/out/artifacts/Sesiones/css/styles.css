@@ -1,0 +1,250 @@
+/* === Variables globales === */
+:root {
+    --primary: #3b82f6;        /* azul suave */
+    --primary-dark: #1e60d0;
+    --accent: #10b981;         /* verde menta */
+    --danger: #ef4444;
+    --warning: #f59e0b;
+    --bg: #f4f6fa;
+    --surface: #ffffff;
+    --text: #222;
+    --text-muted: #6b7280;
+    --border: #e2e8f0;
+    --radius: 12px;
+    --shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    --shadow-hover: 0 10px 25px rgba(0, 0, 0, 0.12);
+    --transition: all 0.25s ease-in-out;
+}
+
+/* === Base === */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    padding: 30px;
+}
+
+/* === Containers === */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.main-container {
+    background: var(--surface);
+    padding: 40px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+.main-container:hover {
+    box-shadow: var(--shadow-hover);
+}
+
+/* === Headers === */
+h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--primary);
+    border-bottom: 3px solid var(--primary);
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+}
+h3 {
+    color: var(--text-muted);
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+/* === Links === */
+a {
+    color: var(--primary);
+    text-decoration: none;
+    transition: var(--transition);
+}
+a:hover {
+    color: var(--primary-dark);
+    text-decoration: underline;
+}
+
+/* === Login Box === */
+.login-container {
+    max-width: 420px;
+    margin: 80px auto;
+    background: var(--surface);
+    padding: 40px 35px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+.login-container:hover {
+    box-shadow: var(--shadow-hover);
+}
+.login-title {
+    text-align: center;
+    color: var(--primary-dark);
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+.form-group label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: var(--text-muted);
+}
+.form-group input {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 12px 14px;
+    font-size: 1rem;
+    transition: var(--transition);
+}
+.form-group input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
+    outline: none;
+}
+
+/* === Buttons === */
+.submit-btn,
+.nav-button {
+    background: var(--primary);
+    color: white;
+    font-weight: 600;
+    padding: 12px 20px;
+    border: none;
+    border-radius: var(--radius);
+    cursor: pointer;
+    transition: var(--transition);
+    box-shadow: var(--shadow);
+    text-align: center;
+}
+.submit-btn:hover,
+.nav-button:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+.nav-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+.nav-button.secondary {
+    background: var(--text-muted);
+}
+.nav-button.secondary:hover {
+    background: #4b5563;
+}
+.nav-button.success {
+    background: var(--accent);
+}
+.nav-button.success:hover {
+    background: #0f9b74;
+}
+.nav-button.danger {
+    background: var(--danger);
+}
+.nav-button.danger:hover {
+    background: #c9302c;
+}
+
+/* === Table (productos) === */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--surface);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    margin-top: 30px;
+}
+thead {
+    background-color: var(--primary);
+    color: white;
+}
+thead th {
+    padding: 14px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 1rem;
+}
+tbody tr {
+    transition: var(--transition);
+}
+tbody td {
+    padding: 14px;
+    border-bottom: 1px solid var(--border);
+}
+tbody tr:nth-child(even) {
+    background-color: #f9fafc;
+}
+tbody tr:hover {
+    background-color: #eef4ff;
+    transform: scale(1.002);
+}
+
+/* === Messages / Notes === */
+.note {
+    background: #fffbea;
+    color: #b58105;
+    border-left: 6px solid var(--warning-color);
+    border-radius: var(--radius);
+    padding: 15px 20px;
+    margin: 25px 0;
+    box-shadow: var(--shadow);
+}
+.error-message {
+    background: #fdecea;
+    color: var(--danger);
+    border-left: 6px solid var(--danger);
+    border-radius: var(--radius);
+    padding: 15px 20px;
+    margin: 25px 0;
+    box-shadow: var(--shadow);
+}
+
+/* === Greeting === */
+.user-greeting {
+    background: #e8f0fe;
+    color: var(--primary-dark);
+    font-weight: 600;
+    padding: 10px 18px;
+    border-radius: var(--radius);
+    display: inline-block;
+    box-shadow: var(--shadow);
+    margin-bottom: 20px;
+}
+
+/* === Responsivo === */
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+    .main-container,
+    .login-container {
+        padding: 25px;
+    }
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+    .nav-buttons {
+        flex-direction: column;
+    }
+}
+
